@@ -1,0 +1,11 @@
+public class faccc {
+    public static void main(String[] args){
+        int n = 5;
+        long Factorial = 1;
+        for(int i=1;i<=n;i++){
+            Factorial=Factorial*(n-1);
+        }
+        System.out.println(Factorial);
+    }
+}
+        
